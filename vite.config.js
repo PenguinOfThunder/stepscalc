@@ -2,7 +2,7 @@
 import { VitePWA } from 'vite-plugin-pwa'
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
-import pwaAssetsConfig from "./pwa-assets.config";
+import pwaAssetsConfig from "./pwa-assets.config.ts";
 const basePath = "/stepscalc/";
 const repoHome = "https://github.com/PenguinOfThunder/stepscalc";
 const appHome = "https://penguinofthunder.github.io/stepscalc/";
