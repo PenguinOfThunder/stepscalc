@@ -24,6 +24,10 @@ For development, I use Visual Studio Code and [devcontainers](https://containers
 
 If you are a developer and want to contribute, see [CONTRIBUTING](./CONTRIBUTING.md) and [CODE OF CONDUCT](/CODE_OF_CONDUCT.md).
 
+### End-to-end tests
+
+Install the Playwright Chromium browser once with `npx playwright install chromium`, then run the browser tests with `npm run test:e2e`. On Linux, use `npx playwright install --with-deps chromium` to install its system dependencies as well. The tests start the Vite development server and run entirely in the browser.
+
 ## Security
 
 See [SECURITY](./SECURITY.md).
